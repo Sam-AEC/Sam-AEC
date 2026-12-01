@@ -1,6 +1,5 @@
 <div align="center">
 
-
 # A. Sam Mohammad
 
 **I make buildings machine-readable.**
@@ -16,7 +15,6 @@ Netherlands · [**AEC Model Bridge**](https://github.com/Sam-AEC/aec-model-bridg
 **AI for Revit you can trust.**
 
 AI assistants such as Claude and Codex read the Revit model you have open. By default, nothing in it changes until a person approves a plan. It is open source: a Python MCP server and a C# Revit add-in.
-
 
 [Quick start](https://github.com/Sam-AEC/aec-model-bridge#quick-start) (mock mode, no Revit needed) · [Tool catalogue](https://github.com/Sam-AEC/aec-model-bridge/blob/main/docs/tools-generated.md) · [Security](https://github.com/Sam-AEC/aec-model-bridge/blob/main/docs/security.md) · [Releases](https://github.com/Sam-AEC/aec-model-bridge/releases/latest)
 
